@@ -10,7 +10,7 @@ async def async_setup_entry(hass, entry, async_add_entities):
 
 
 class Online(CoordinatorEntity, BinarySensorEntity):
-    _attr_name = "Server"
+    _attr_translation_key = "server"
     _attr_has_entity_name = True
     _attr_device_class = BinarySensorDeviceClass.CONNECTIVITY
 
@@ -24,7 +24,7 @@ class Online(CoordinatorEntity, BinarySensorEntity):
 
 
 class BackupHealthy(CoordinatorEntity, BinarySensorEntity):
-    _attr_name = "Automatische Sicherung"
+    _attr_translation_key = "backup_healthy"
     _attr_has_entity_name = True
     _attr_icon = "mdi:backup-restore"
 

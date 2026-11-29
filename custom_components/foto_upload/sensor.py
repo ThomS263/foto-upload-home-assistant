@@ -37,7 +37,7 @@ class Base(CoordinatorEntity, SensorEntity):
 
 
 class TotalFiles(Base):
-    _attr_name = "Dateien gesamt"
+    _attr_translation_key = "files_total"
     _attr_icon = "mdi:image-multiple"
 
     def __init__(self, coordinator, entry): super().__init__(coordinator, entry, "files_total")
@@ -48,7 +48,7 @@ class TotalFiles(Base):
 
 
 class Version(Base):
-    _attr_name = "Version"
+    _attr_translation_key = "version"
     _attr_icon = "mdi:information-outline"
 
     def __init__(self, coordinator, entry): super().__init__(coordinator, entry, "version")
@@ -69,7 +69,7 @@ class AlbumFiles(Base):
 
 
 class StorageFree(Base):
-    _attr_name = "Speicher frei"
+    _attr_translation_key = "storage_free"
     _attr_icon = "mdi:harddisk"
     _attr_native_unit_of_measurement = "GiB"
 
@@ -82,7 +82,7 @@ class StorageFree(Base):
 
 
 class ActiveAlbums(Base):
-    _attr_name = "Aktive Alben"
+    _attr_translation_key = "albums_active"
     _attr_icon = "mdi:image-album"
 
     def __init__(self, coordinator, entry): super().__init__(coordinator, entry, "albums_active")
@@ -91,7 +91,7 @@ class ActiveAlbums(Base):
 
 
 class ArchivedAlbums(Base):
-    _attr_name = "Archivierte Alben"
+    _attr_translation_key = "albums_archived"
     _attr_icon = "mdi:archive"
 
     def __init__(self, coordinator, entry): super().__init__(coordinator, entry, "albums_archived")
@@ -100,7 +100,7 @@ class ArchivedAlbums(Base):
 
 
 class LastUpload(Base):
-    _attr_name = "Letzter Upload"
+    _attr_translation_key = "last_upload"
     _attr_icon = "mdi:clock-outline"
     _attr_device_class = SensorDeviceClass.TIMESTAMP
 
@@ -112,7 +112,7 @@ class LastUpload(Base):
 
 
 class LastBackup(Base):
-    _attr_name = "Letzte Sicherung"
+    _attr_translation_key = "last_backup"
     _attr_icon = "mdi:backup-restore"
     _attr_device_class = SensorDeviceClass.TIMESTAMP
 
@@ -126,7 +126,7 @@ class LastBackup(Base):
 
 
 class ExpiredShares(Base):
-    _attr_name = "Abgelaufene Gästelinks"
+    _attr_translation_key = "expired_shares"
     _attr_icon = "mdi:link-off"
 
     def __init__(self, coordinator, entry): super().__init__(coordinator, entry, "expired_shares")
