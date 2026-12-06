@@ -17,3 +17,9 @@ Unter `blueprints/automation/thoms263/` liegen drei importierbare Vorlagen:
 - **Sicherung fehlerhaft** – meldet eine nicht gesunde automatische Sicherung.
 
 Die gewünschte Benachrichtigungsaktion wird beim Erstellen der Automation im Home-Assistant-Editor ausgewählt. Dadurch funktionieren die Vorlagen mit der Home-Assistant-App, Telegram und anderen eingerichteten Benachrichtigungsdiensten, ohne einen bestimmten Dienst fest einzubauen.
+
+Zum Importieren in Home Assistant unter **Einstellungen → Automationen & Szenen → Blueprints → Blueprint importieren** eine dieser Adressen einfügen:
+
+- `https://raw.githubusercontent.com/ThomS263/foto-upload-home-assistant/main/blueprints/automation/thoms263/foto_upload_server_offline.yaml`
+- `https://raw.githubusercontent.com/ThomS263/foto-upload-home-assistant/main/blueprints/automation/thoms263/foto_upload_low_storage.yaml`
+- `https://raw.githubusercontent.com/ThomS263/foto-upload-home-assistant/main/blueprints/automation/thoms263/foto_upload_backup_problem.yaml`
