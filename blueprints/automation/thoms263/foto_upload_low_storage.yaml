@@ -1,0 +1,35 @@
+blueprint:
+  name: Foto-Upload – Speicher wird knapp
+  description: Sendet eine Benachrichtigung, wenn der freie Speicher unter den gewählten Grenzwert fällt.
+  domain: automation
+  input:
+    storage_entity:
+      name: Sensor „Speicher frei“
+      selector:
+        entity:
+          filter:
+            - domain: sensor
+    threshold:
+      name: Grenzwert in GiB
+      default: 2
+      selector:
+        number:
+          min: 1
+          max: 100
+          unit_of_measurement: GiB
+          mode: box
+    notify_action:
+      name: Benachrichtigungsaktion
+      selector:
+        action: {}
+
+triggers:
+  - trigger: numeric_state
+    entity_id: !input storage_entity
+    below: !input threshold
+
+actions:
+  - choose: []
+    default: !input notify_action
+
+mode: single

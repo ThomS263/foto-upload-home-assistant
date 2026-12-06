@@ -7,3 +7,13 @@ Die Integration feuert bei neuen Dateien das Ereignis `foto_upload_new_files` mi
 - `entry_id`: Kennung der Integration
 
 Eine fertige Beispielautomation liegt unter `examples/new-upload-notification.yaml`. Zusätzlich gibt es Sensoren für Verbindung, Version, Dateien, Speicher, aktive und archivierte Alben, letzten Upload, Backup und abgelaufene Links. Neu angelegte Alben erscheinen automatisch ohne erneutes Einrichten der Integration.
+
+## Fertige Blueprints
+
+Unter `blueprints/automation/thoms263/` liegen drei importierbare Vorlagen:
+
+- **Server nicht erreichbar** – meldet einen länger dauernden Verbindungsausfall.
+- **Speicher wird knapp** – meldet das Unterschreiten eines frei wählbaren GiB-Grenzwerts.
+- **Sicherung fehlerhaft** – meldet eine nicht gesunde automatische Sicherung.
+
+Die gewünschte Benachrichtigungsaktion wird beim Erstellen der Automation im Home-Assistant-Editor ausgewählt. Dadurch funktionieren die Vorlagen mit der Home-Assistant-App, Telegram und anderen eingerichteten Benachrichtigungsdiensten, ohne einen bestimmten Dienst fest einzubauen.

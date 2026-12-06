@@ -1,0 +1,37 @@
+blueprint:
+  name: Foto-Upload – Sicherung fehlerhaft
+  description: Sendet eine Benachrichtigung, wenn die automatische Sicherung nicht gesund ist.
+  domain: automation
+  input:
+    backup_entity:
+      name: Sensor „Automatische Sicherung“
+      selector:
+        entity:
+          filter:
+            - domain: binary_sensor
+    problem_minutes:
+      name: Wartezeit in Minuten
+      default: 10
+      selector:
+        number:
+          min: 1
+          max: 120
+          unit_of_measurement: min
+          mode: slider
+    notify_action:
+      name: Benachrichtigungsaktion
+      selector:
+        action: {}
+
+triggers:
+  - trigger: state
+    entity_id: !input backup_entity
+    to: "off"
+    for:
+      minutes: !input problem_minutes
+
+actions:
+  - choose: []
+    default: !input notify_action
+
+mode: single

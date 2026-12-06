@@ -1,0 +1,38 @@
+blueprint:
+  name: Foto-Upload – Server nicht erreichbar
+  description: Sendet eine Benachrichtigung, wenn der Foto-Upload-Server länger nicht erreichbar ist.
+  domain: automation
+  input:
+    server_entity:
+      name: Server-Verbindung
+      selector:
+        entity:
+          filter:
+            - domain: binary_sensor
+              device_class: connectivity
+    offline_minutes:
+      name: Wartezeit in Minuten
+      default: 5
+      selector:
+        number:
+          min: 1
+          max: 60
+          unit_of_measurement: min
+          mode: slider
+    notify_action:
+      name: Benachrichtigungsaktion
+      selector:
+        action: {}
+
+triggers:
+  - trigger: state
+    entity_id: !input server_entity
+    to: "off"
+    for:
+      minutes: !input offline_minutes
+
+actions:
+  - choose: []
+    default: !input notify_action
+
+mode: single
