@@ -10,7 +10,7 @@ HACS, Hassfest, Python-Syntax und der Add-on-Container werden bei Änderungen au
 | Komponente | Version | Aufgabe |
 | --- | --- | --- |
 | HACS-Integration | 1.8.0 | Überwacht Server, Speicher, Alben, Uploads, Sicherungen und Freigabelinks mit übersetzten Entitätsnamen |
-| Home-Assistant-Add-on | 3.9.0 | Betreibt den vollständigen Foto-Upload-Server auf Home Assistant OS/Supervised |
+| Home-Assistant-Add-on | 4.0.0 | Betreibt den vollständigen Foto-Upload-Server inklusive Aufbewahrungsregeln und verschlüsselter Sicherungen |
 
 Für die sichere Verbindung kopierst du in der Foto-Upload-Verwaltung unter **Sicherheit, Funnel & Updates** den nur lesbaren Home-Assistant-Status-Token. Home Assistant fragt bei einem ungültigen Schlüssel automatisch erneut danach.
 

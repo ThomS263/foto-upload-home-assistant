@@ -1,12 +1,14 @@
 # Foto-Upload für Home Assistant und HACS
 
+[Gemeinsame Projektübersicht](https://thoms263.github.io/) · [Foto-Upload-Server](https://github.com/ThomS263/foto-upload)
+
 Home Assistant integration and add-on for the self-hosted [Foto-Upload server](https://github.com/ThomS263/foto-upload). The integration monitors availability, storage, albums, uploads, backups and expired guest links. The optional add-on runs the complete server directly on Home Assistant OS or Supervised.
 
 <p align="center">
   <img src="custom_components/foto_upload/brand/icon.png" alt="Foto-Upload-Symbol" width="120">
 </p>
 
-**Aktueller Stand:** Integration **1.8.0**, Add-on/Server **3.9.0**. Das Repository ist öffentlich und über HACS installierbar. Fertige Automations-Blueprints für Serverausfall, knappen Speicher und Sicherungsprobleme liegen unter `blueprints/automation/thoms263/`.
+**Aktueller Stand:** Integration **1.8.0**, Add-on/Server **4.0.0**. Das Repository ist öffentlich und über HACS installierbar. Fertige Automations-Blueprints für Serverausfall, knappen Speicher und Sicherungsprobleme liegen unter `blueprints/automation/thoms263/`.
 
 Dieses Repository bietet zwei Wege:
 
