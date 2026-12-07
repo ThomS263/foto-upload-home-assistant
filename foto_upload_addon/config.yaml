@@ -1,5 +1,5 @@
 name: Foto-Upload
-version: "4.0.1"
+version: "4.1.0"
 slug: foto_upload
 description: Private Foto- und Videoalben direkt auf Home Assistant betreiben
 url: https://github.com/ThomS263/foto-upload-home-assistant
