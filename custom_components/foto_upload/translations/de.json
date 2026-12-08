@@ -4,7 +4,7 @@
       "files_total": {"name": "Dateien gesamt"}, "version": {"name": "Version"},
       "storage_free": {"name": "Speicher frei"}, "albums_active": {"name": "Aktive Alben"},
       "albums_archived": {"name": "Archivierte Alben"}, "last_upload": {"name": "Letzter Upload"},
-      "last_backup": {"name": "Letzte Sicherung"}, "expired_shares": {"name": "Abgelaufene Gästelinks"}
+      "last_backup": {"name": "Letzte Sicherung"}, "last_cloud_backup": {"name": "Letzte Cloud-Sicherung"}, "expired_shares": {"name": "Abgelaufene Gästelinks"}
     },
     "binary_sensor": {"server": {"name": "Server"}, "backup_healthy": {"name": "Automatische Sicherung"}}
   },

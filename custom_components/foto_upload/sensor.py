@@ -13,7 +13,8 @@ async def async_setup_entry(hass, entry, async_add_entities):
     async_add_entities([
         TotalFiles(coordinator, entry), Version(coordinator, entry), StorageFree(coordinator, entry),
         ActiveAlbums(coordinator, entry), ArchivedAlbums(coordinator, entry),
-        LastUpload(coordinator, entry), LastBackup(coordinator, entry), ExpiredShares(coordinator, entry),
+        LastUpload(coordinator, entry), LastBackup(coordinator, entry), LastCloudBackup(coordinator, entry),
+        ExpiredShares(coordinator, entry),
     ])
     known = set()
 
@@ -123,6 +124,20 @@ class LastBackup(Base):
         return datetime.fromtimestamp(value, timezone.utc) if value else None
     @property
     def extra_state_attributes(self): return self.coordinator.data.get("backup", {})
+
+
+class LastCloudBackup(Base):
+    _attr_translation_key = "last_cloud_backup"
+    _attr_icon = "mdi:cloud-check-outline"
+    _attr_device_class = SensorDeviceClass.TIMESTAMP
+
+    def __init__(self, coordinator, entry): super().__init__(coordinator, entry, "last_cloud_backup")
+    @property
+    def native_value(self):
+        value = self.coordinator.data.get("cloud", {}).get("success", 0)
+        return datetime.fromtimestamp(value, timezone.utc) if value else None
+    @property
+    def extra_state_attributes(self): return self.coordinator.data.get("cloud", {})
 
 
 class ExpiredShares(Base):
